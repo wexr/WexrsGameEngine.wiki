@@ -13,4 +13,4 @@ LWJGL is open source software and freely available at no charge.
 <br/>
 Since this is a lightweight 3D game - making a jar is far from simple.<br />
 The tutorials i'm currently following have one on extracting the game further down the line.
-This means that if you want to try it your self, you have to download the whole game project along with the utilities and run it from a IDE.
+This means that if you want to try it your self, you have to download the whole game project along with the utilities and run it from an IDE.

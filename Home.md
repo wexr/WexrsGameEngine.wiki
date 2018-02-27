@@ -1,6 +1,6 @@
 Welcome to the WexrsGameEngine wiki!
 
-<b> What is LWJGL?</b>
+<b> What is LWJGL?</b> <br />
 LWJGL is a Java library that enables cross-platform access to popular native APIs useful in the development of graphics (OpenGL), audio (OpenAL) and parallel computing (OpenCL) applications. 
 This access is direct and high-performance, yet also wrapped in a type-safe and user-friendly layer, appropriate for the Java ecosystem.
 
